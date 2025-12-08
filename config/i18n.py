@@ -16,7 +16,7 @@ class Translations:
             "Пока вы не напишете цель обращения — человек не придёт!"
         ),
         "user_buy": (
-            "Список доступных товаров и цены — в @botmybot\n\n"
+            "Список доступных товаров и цены — в @ezcrypt_supportbot\n\n"
             "Доступные методы оплаты:\n"
             "• СБП (РФ банк)\n"
             "• USDT (TRC20 / TON)\n"
@@ -112,7 +112,7 @@ class Translations:
             "Until you write the purpose of your request - no one will come!"
         ),
         "user_buy": (
-            "List of available products and prices — in @botmybot\n\n"
+            "List of available products and prices — in @ezcrypt_supportbot\n\n"
             "Available payment methods:\n"
             "• SBP (RU bank)\n"
             "• USDT (TRC20 / TON)\n"

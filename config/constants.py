@@ -12,7 +12,7 @@ class Messages:
     )
     
     USER_BUY = (
-        "Список доступных товаров и цены — в @botmybot\n\n"
+        "Список доступных товаров и цены — в @ezcrypt_supportbot\n\n"
         "Доступные методы оплаты:\n"
         "• СБП (РФ банк)\n"
         "• USDT (TRC20 / TON)\n"
